@@ -1,6 +1,6 @@
 # Market Intelligence Diff — {YYYY-Q#}
 
-**Generated:** {date}  
+**Generated:** {date}
 **Baseline:** {previous brief/date}
 
 ## Material changes

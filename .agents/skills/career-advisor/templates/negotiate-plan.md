@@ -1,7 +1,7 @@
 # Negotiation Plan — {company} / {role} — {date}
 
-**Decision deadline:** {date}  
-**BATNA:** {summary}  
+**Decision deadline:** {date}
+**BATNA:** {summary}
 **Walkaway:** {conditions}
 
 ## Priorities

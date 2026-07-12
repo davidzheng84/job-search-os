@@ -1,7 +1,7 @@
 # Career Focus Memo — {date}
 
-**Horizon:** {12/18/24 months}  
-**Weekly bandwidth:** {hours}  
+**Horizon:** {12/18/24 months}
+**Weekly bandwidth:** {hours}
 **Budget:** {amount/range}
 
 ## Recommendation

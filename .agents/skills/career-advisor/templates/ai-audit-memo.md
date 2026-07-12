@@ -1,7 +1,7 @@
 # AI Exposure Audit — {role} — {date}
 
-**Horizon:** {3/5/10 years}  
-**Estimated range:** {low–high}%  
+**Horizon:** {3/5/10 years}
+**Estimated range:** {low–high}%
 **Verdict:** {resilient / reshapeable / at risk}
 
 ## Task model

@@ -1,8 +1,8 @@
 # Interview Brief — {company} / {role}
 
-**Stage:** {screen/hiring manager/panel/final}  
-**Date/time/time zone:** {value}  
-**Interviewers:** {names/roles/links}  
+**Stage:** {screen/hiring manager/panel/final}
+**Date/time/time zone:** {value}
+**Interviewers:** {names/roles/links}
 **Format:** {video/phone/in person/case}
 
 ## Role thesis

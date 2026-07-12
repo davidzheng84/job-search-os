@@ -2,14 +2,14 @@
 
 > Fictional worked example. The employer, role, compensation, sources, and scores are illustrative.
 
-**Date:** 2026-06-15  
-**Source:** fictional careers page  
-**Location:** Edmonton, AB; hybrid  
+**Date:** 2026-06-15
+**Source:** fictional careers page
+**Location:** Edmonton, AB; hybrid
 **Illustrative compensation:** $152K–$178K total
 
 ## Recommendation
 
-**APPLY — conditional on confirming decision authority and the outside-work clause.**  
+**APPLY — conditional on confirming decision authority and the outside-work clause.**
 **Weighted score:** 7.8 / 10
 
 The role clears Steve's location and compensation gates and uses his technical-sales combination in a growing energy market. The largest risks are a vague account-ownership model and a broad template statement about outside business activity.

@@ -1,8 +1,8 @@
 # Interview Debrief — {company} / {role} — {date}
 
-**Stage:** {value}  
-**Interviewers:** {value}  
-**Duration:** {value}  
+**Stage:** {value}
+**Interviewers:** {value}
+**Duration:** {value}
 **Next step/timing stated:** {value}
 
 ## Observed facts

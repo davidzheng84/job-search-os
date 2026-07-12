@@ -1,6 +1,6 @@
 # North-Star Quarterly Review — {YYYY-Q#}
 
-**Previous review:** {date or first review}  
+**Previous review:** {date or first review}
 **Energy entering the review:** {depleted/mixed/steady/energized}
 
 ## Quarter in one sentence
