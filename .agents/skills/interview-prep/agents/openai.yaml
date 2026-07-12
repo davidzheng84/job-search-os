@@ -1,0 +1,7 @@
+interface:
+  display_name: "Interview Prep"
+  short_description: "Build verified stories and practice scored interviews"
+  default_prompt: "Use $interview-prep to prepare me for this interview using only verified experience."
+
+policy:
+  allow_implicit_invocation: true

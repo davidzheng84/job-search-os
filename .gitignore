@@ -1,0 +1,28 @@
+# Your personal data — never commit these.
+profile.md
+data/
+!data/.gitkeep
+
+# The tools write real search artifacts here:
+**/decisions/
+**/applications/
+**/weekly/
+**/market-intelligence/
+job-tracker.md
+experience-bank.md
+story-bank.md
+scout-state.json
+watch-list.md
+refresh-state.json
+
+# Keep the *.template.* versions (they are the shippable, empty ones)
+!**/*.template.*
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+__pycache__/
+*.pyc

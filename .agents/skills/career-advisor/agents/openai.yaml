@@ -1,0 +1,7 @@
+interface:
+  display_name: "Career Advisor"
+  short_description: "Screen roles and make evidence-based career decisions"
+  default_prompt: "Use $career-advisor to screen this opportunity before I spend time applying."
+
+policy:
+  allow_implicit_invocation: true

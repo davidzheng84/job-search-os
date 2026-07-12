@@ -1,0 +1,7 @@
+interface:
+  display_name: "Resume Forge"
+  short_description: "Tailor truthful ATS resumes from verified experience"
+  default_prompt: "Use $resume-forge to tailor my resume for this job without inventing any claims."
+
+policy:
+  allow_implicit_invocation: true
