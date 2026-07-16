@@ -1,5 +1,6 @@
 # Your personal data — never commit these.
 profile.md
+!examples/steve/profile.md
 data/
 !data/.gitkeep
 
@@ -11,6 +12,8 @@ data/
 job-tracker.md
 experience-bank.md
 story-bank.md
+!examples/steve/experience-bank.md
+!examples/steve/story-bank.md
 scout-state.json
 watch-list.md
 refresh-state.json
