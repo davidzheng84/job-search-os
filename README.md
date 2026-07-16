@@ -89,19 +89,31 @@ For user-wide installation, copy the three folders from `.agents/skills/` to `~/
 
 ## Add to ChatGPT
 
-### ChatGPT desktop app
+ChatGPT supports the same Agent Skills format, but it does not discover this
+repository's `.agents/skills/` folder automatically.
 
-The ChatGPT desktop app supports the same skill format.
+1. In ChatGPT, select your profile icon, then **Skills**.
+2. Select **Create** and then **Upload from your computer**.
+3. Upload each skill you want from `.agents/skills/`: `career-advisor`,
+   `resume-forge`, and `interview-prep`.
+4. Confirm the skills appear under **Installed**, then invoke them by name:
 
-1. Open the cloned `job-search-os` folder as a project/workspace. Its `.agents/skills/` directory supplies the three skills.
-2. Open **Skills** in the sidebar to confirm they are visible. Restart the app if they do not appear.
-3. Use the same explicit prompts shown above, including `$career-advisor`, `$resume-forge`, or `$interview-prep`.
+   ```text
+   Use $career-advisor to screen this job before I apply: <URL or pasted JD>
+   Use $resume-forge to tailor my resume for this role using only verified claims.
+   Use $interview-prep to prepare a hiring-manager interview for <application-slug>.
+   ```
 
-You can also copy the folders to `~/.agents/skills/` for user-wide discovery. Keep `profile.md`, experience history, application files, and interview notes inside a private local workspace.
+Personal Skills availability depends on your ChatGPT plan and workspace settings.
+They must be added separately on desktop and web/mobile; they do not currently
+sync between those surfaces. See OpenAI's current
+[Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
+instructions.
 
-### ChatGPT on the web
-
-This repository is a set of local skills, not a published ChatGPT workspace plugin. For a one-off web session, create a private ChatGPT Project, upload only the specific skill instructions/references you need plus your completed profile, and ask ChatGPT to follow that workflow. Do not use a public/shared Project for personal career data. Organization-wide installation on ChatGPT Work would require packaging and publishing these skills as a plugin, which is intentionally outside this repository's current scope.
+Keep `profile.md`, experience history, application files, and interview notes in
+a private workspace or private ChatGPT Project. Do not upload personal career data
+to a public/shared Project. This repository is not a published plugin, so
+organization-wide distribution is outside its current scope.
 
 ## First workflow
 
